@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:DD2476,100:F7971E&height=220&section=header&text=Nguyen%20Hoang%20Tuan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20IoT%20%E2%80%A2%20Full-stack&descAlignY=60&descSize=20&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DD2476&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Ho%C3%A0ng+Tu%E1%BA%A5n+%F0%9F%91%8B;I+build+AI+apps%2C+IoT+systems+%26+web+platforms;Python+%7C+TypeScript+%7C+Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=DD2476&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Ho%C3%A0ng+Tu%E1%BA%A5n+%F0%9F%91%8B;I+turn+data+%2B+sensors+into+smart+apps" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -11,79 +11,135 @@
   <img src="https://komarev.com/ghpvc/?username=nguyenhoangtuan123&style=for-the-badge&color=8E2DE2&label=Profile+views" />
 </p>
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 ### 🙋‍♂️ About me
 
-- 🎓 Student at **[Your University]**, majoring in **[Your Major]**
-- 🧠 Love building **AI / Computer Vision** apps and **IoT** systems
-- 🌱 Currently exploring **LLM agents, MCP, and full-stack web**
-- ⚡ Fun fact: **[something about you]**
+- 🎓 Student at **[Your University]** · **[Your Major]**
+- 🧠 I build **AI apps** that see, listen and remember
+- 🔌 …and connect them to **real hardware** (Arduino, ESP32, MQTT)
+- 🌐 Then ship them as **full-stack web apps**
+- 📍 Vietnam 🇻🇳 · ⚡ Fun fact: **[something about you]**
 
-### 🛠️ Tech stack
+</td>
+<td width="45%" valign="top">
+
+### 🔭 Right now
+
+- 🛠️ Building **vietdub**: auto Vietnamese dubbing for short videos
+- 🌱 Growing **AgriBot**: smart ADN-tower farming
+- 📚 Learning **LLM agents & MCP**
+- 🤝 Open to **internships & collabs**
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,express,prisma,postgres,supabase,flask,opencv,tensorflow,sklearn,arduino,docker,git,vscode&perline=9" />
 </p>
 
-<!-- ====== 1. AI & COMPUTER VISION ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:8E2DE2,100:4A00E0&height=70&section=header&text=AI%20and%20Computer%20Vision&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+<!-- ====== SPOTLIGHT (bento grid) ====== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:8E2DE2,100:DD2476&height=70&section=header&text=Spotlight%20Projects&fontSize=30&fontColor=ffffff&fontAlignY=55" />
 
-| Project | Description | Tech |
-|---|---|---|
-| 😊 [**face_recognition_detection**](https://github.com/nguyenhoangtuan123/face_recognition_detection) | Facial emotion recognition with Custom CNN vs. MobileNetV2 + Attention; Streamlit app + real-time webcam | <img height="28" src="https://skillicons.dev/icons?i=py,tensorflow,opencv" /> |
-| 👁️ [**emotional_recognition_and_eye_tracking**](https://github.com/nguyenhoangtuan123/emotional_recognition_and_eye_tracking) | Real-time eye tracking (MediaPipe) + emotion recognition (DeepFace), multi-threaded | <img height="28" src="https://skillicons.dev/icons?i=py,opencv" /> |
-| 💺 [**Detection**](https://github.com/nguyenhoangtuan123/Detection) | Seat-occupancy detection from video with a live seat map | <img height="28" src="https://skillicons.dev/icons?i=py,opencv" /> |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<!-- ====== 2. MACHINE LEARNING & DATA ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:11998E,100:38EF7D&height=70&section=header&text=Machine%20Learning%20and%20Data&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+#### 🫀 [Heartbeat-checking-system](https://github.com/nguyenhoangtuan123/Heartbeat-checking-system)
+ECG heartbeat classification, from sensor to screen.
 
-| Project | Description | Tech |
-|---|---|---|
-| 🌍 [**IUCN_species_prediction**](https://github.com/nguyenhoangtuan123/IUCN_species_prediction) | Predicts species population trends (LightGBM + TF-IDF, ~94% accuracy) | <img height="28" src="https://skillicons.dev/icons?i=py,sklearn" /> |
-| 🌿 [**web_do_an**](https://github.com/nguyenhoangtuan123/web_do_an) | Web app for the species-trend model (backend + frontend) | <img height="28" src="https://skillicons.dev/icons?i=py,ts,react" /> |
-| 🧪 [**web-demo**](https://github.com/nguyenhoangtuan123/web-demo) | Lightweight demo server for the species-trend model | <img height="28" src="https://skillicons.dev/icons?i=py" /> |
-| 📈 [**Data_analysis**](https://github.com/nguyenhoangtuan123/Data_analysis) | Sales data analysis for a mother & baby retail company | 📊 Data analysis |
+✅ Real-time ECG capture with **Arduino**<br>
+✅ Several ML models + **Explainable AI**<br>
+✅ Live **React** dashboard
 
-<!-- ====== 3. AI APPS & CHATBOTS ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF512F,100:DD2476&height=70&section=header&text=AI%20Apps%20and%20Chatbots&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+<img height="30" src="https://skillicons.dev/icons?i=arduino,py,react" />
 
-| Project | Description | Tech |
-|---|---|---|
-| 💬 [**miru-chatbot**](https://github.com/nguyenhoangtuan123/miru-chatbot) | Miru – mental-health support chatbot with long-term memory (MCP + Supabase + Gemini) | <img height="28" src="https://skillicons.dev/icons?i=py,nextjs,supabase" /> |
-| 🎙️ [**vietdub**](https://github.com/nguyenhoangtuan123/vietdub) | Auto Vietnamese dubbing for Chinese short videos: Whisper → Gemini → Edge TTS → ffmpeg, with .srt subtitles | <img height="28" src="https://skillicons.dev/icons?i=py,ts" /> |
+</td>
+<td width="50%" valign="top">
 
-<!-- ====== 4. IOT & HEALTHCARE ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:00C6FF,100:0072FF&height=70&section=header&text=IoT%20and%20Healthcare&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+#### 🌍 [IUCN_species_prediction](https://github.com/nguyenhoangtuan123/IUCN_species_prediction)
+Predicts whether a species' population is rising, falling or stable.
 
-| Project | Description | Tech |
-|---|---|---|
-| 🫀 [**Heartbeat-checking-system**](https://github.com/nguyenhoangtuan123/Heartbeat-checking-system) | ECG heartbeat classification: Arduino data capture, ML models + Explainable AI, React dashboard | <img height="28" src="https://skillicons.dev/icons?i=arduino,py,react" /> |
-| 🌱 [**ADN_pole_project**](https://github.com/nguyenhoangtuan123/ADN_pole_project) | AgriBot – smart ADN-tower farming: monitoring, pump/valve control via MQTT, watering schedule, chatbot | <img height="28" src="https://skillicons.dev/icons?i=py,flask,arduino" /> |
-| 🤖 [**CS311**](https://github.com/nguyenhoangtuan123/CS311) | AIoT server with an AI agent and a monitoring dashboard | <img height="28" src="https://skillicons.dev/icons?i=py,html" /> |
+✅ **~94% accuracy** (LightGBM + TF-IDF)<br>
+✅ **3,008 features** from biology & habitat text<br>
+✅ Shipped as a web app → [web_do_an](https://github.com/nguyenhoangtuan123/web_do_an)
 
-<!-- ====== 5. WEB & FULL-STACK ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:F7971E,100:FFD200&height=70&section=header&text=Web%20and%20Full-stack&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+<img height="30" src="https://skillicons.dev/icons?i=py,sklearn,ts,react" />
 
-| Project | Description | Tech |
-|---|---|---|
-| 🏪 [**store-chain-management**](https://github.com/nguyenhoangtuan123/store-chain-management) | Multi-store management system: REST API + Swagger, React frontend, Docker, CI | <img height="28" src="https://skillicons.dev/icons?i=nodejs,ts,react,prisma,postgres,docker" /> |
-| 💰 [**Wealthrise_app**](https://github.com/nguyenhoangtuan123/Wealthrise_app) | Personal finance web app | <img height="28" src="https://skillicons.dev/icons?i=ts,react,vite" /> |
-| 📝 [**making-exam-project**](https://github.com/nguyenhoangtuan123/making-exam-project) | Multiple-choice question bank: import, auto-generate, shuffle and export exam sets | <img height="28" src="https://skillicons.dev/icons?i=py,html" /> |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<!-- ====== 6. GAMES & COURSEWORK ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:7F00FF,100:E100FF&height=70&section=header&text=Games%20and%20Coursework&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+#### 💬 [miru-chatbot](https://github.com/nguyenhoangtuan123/miru-chatbot)
+Miru, a mental-health support chatbot that remembers you.
 
-| Project | Description | Tech |
-|---|---|---|
-| 🧟 [**zombieshooting**](https://github.com/nguyenhoangtuan123/zombieshooting) | 2D zombie shooting game with UML design | <img height="28" src="https://skillicons.dev/icons?i=py" /> |
-| 📚 [**IT003.Q21.TTNT**](https://github.com/nguyenhoangtuan123/IT003.Q21.TTNT) | Data Structures & Algorithms lab: sorting benchmarks on int/float datasets | <img height="28" src="https://skillicons.dev/icons?i=py" /> |
+✅ **Long-term memory** via MCP<br>
+✅ **Gemini** + **Supabase** backend<br>
+✅ **Next.js** public UI
 
-<!-- ====== STATS ====== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:8E2DE2,50:DD2476,100:F7971E&height=70&section=header&text=GitHub%20Stats&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+<img height="30" src="https://skillicons.dev/icons?i=py,nextjs,supabase" />
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏪 [store-chain-management](https://github.com/nguyenhoangtuan123/store-chain-management)
+Multi-store management system, production-style.
+
+✅ REST API + **Swagger** docs<br>
+✅ **Prisma + PostgreSQL**, React + Vite UI<br>
+✅ **Docker** + GitHub Actions CI
+
+<img height="30" src="https://skillicons.dev/icons?i=nodejs,ts,react,prisma,postgres,docker" />
+
+</td>
+</tr>
+</table>
+
+<!-- ====== MORE PROJECTS ====== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:00C6FF,100:0072FF&height=70&section=header&text=More%20Projects&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| 🟣 | [**face_recognition_detection**](https://github.com/nguyenhoangtuan123/face_recognition_detection) | Facial emotion recognition; compares Custom CNN vs. MobileNetV2 + Attention, with Streamlit app & live webcam | <img height="24" src="https://skillicons.dev/icons?i=py,tensorflow,opencv" /> |
+| 🟣 | [**emotional_recognition_and_eye_tracking**](https://github.com/nguyenhoangtuan123/emotional_recognition_and_eye_tracking) | Real-time eye tracking (MediaPipe) + emotion recognition (DeepFace), multi-threaded | <img height="24" src="https://skillicons.dev/icons?i=py,opencv" /> |
+| 🟣 | [**Detection**](https://github.com/nguyenhoangtuan123/Detection) | Detects occupied seats in video and draws a live seat map | <img height="24" src="https://skillicons.dev/icons?i=py,opencv" /> |
+| 🔴 | [**vietdub**](https://github.com/nguyenhoangtuan123/vietdub) | Dubs Chinese short videos into Vietnamese: Whisper → Gemini → Edge TTS → ffmpeg, plus .srt subtitles | <img height="24" src="https://skillicons.dev/icons?i=py,ts" /> |
+| 🔵 | [**ADN_pole_project**](https://github.com/nguyenhoangtuan123/ADN_pole_project) | AgriBot: ADN-tower farming dashboard, pump/valve control over MQTT (ESP32), watering schedule, chatbot | <img height="24" src="https://skillicons.dev/icons?i=py,flask,arduino" /> |
+| 🔵 | [**CS311**](https://github.com/nguyenhoangtuan123/CS311) | AIoT server with an AI agent and monitoring dashboard | <img height="24" src="https://skillicons.dev/icons?i=py,html" /> |
+| 🟠 | [**Wealthrise_app**](https://github.com/nguyenhoangtuan123/Wealthrise_app) | Personal finance web app | <img height="24" src="https://skillicons.dev/icons?i=ts,react,vite" /> |
+| 🟠 | [**making-exam-project**](https://github.com/nguyenhoangtuan123/making-exam-project) | Imports question banks and auto-generates, shuffles & exports multiple-choice exams | <img height="24" src="https://skillicons.dev/icons?i=py,html" /> |
+| 🟢 | [**Data_analysis**](https://github.com/nguyenhoangtuan123/Data_analysis) | Sales data analysis for a mother & baby retail company | 📊 |
+| 🎮 | [**zombieshooting**](https://github.com/nguyenhoangtuan123/zombieshooting) | 2D zombie shooting game, designed with UML | <img height="24" src="https://skillicons.dev/icons?i=py" /> |
+
+<sub>🟣 AI & Computer Vision · 🔴 AI apps · 🔵 IoT · 🟠 Web · 🟢 Data · 🎮 Games</sub>
+
+<!-- ====== LEARNING JOURNEY ====== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:11998E,100:38EF7D&height=70&section=header&text=Learning%20Journey&fontSize=30&fontColor=ffffff&fontAlignY=55" />
+
+- [x] ~~Python & OOP~~ → built a zombie shooter game 🧟
+- [x] ~~Data Structures & Algorithms~~ → sorting benchmarks in IT003 📚
+- [x] ~~Machine Learning~~ → species-trend model at ~94% accuracy 🌍
+- [x] ~~Computer Vision & Deep Learning~~ → emotion recognition, eye tracking, seat detection 👁️
+- [x] ~~IoT (Arduino, ESP32, MQTT)~~ → ECG system & AgriBot 🔌
+- [x] ~~Full-stack TypeScript~~ → store-chain management with Docker & CI 🏪
+- [ ] LLM agents & MCP → *in progress with Miru* 💬
+- [ ] **[Next thing you want to learn]**
+
+<!-- ====== SNAKE ====== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:F7971E,100:DD2476&height=70&section=header&text=Contribution%20Snake&fontSize=30&fontColor=ffffff&fontAlignY=55" />
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nguyenhoangtuan123&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenhoangtuan123&layout=compact&theme=radical&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyenhoangtuan123/nguyenhoangtuan123/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nguyenhoangtuan123/nguyenhoangtuan123/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/nguyenhoangtuan123/nguyenhoangtuan123/output/github-snake.svg" />
+  </picture>
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nguyenhoangtuan123&theme=radical&hide_border=true" />
 </p>
