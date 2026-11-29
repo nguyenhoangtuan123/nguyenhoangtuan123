@@ -17,11 +17,11 @@
 
 ### 🙋‍♂️ About me
 
-- 🎓 Student at **[Your University]** · **[Your Major]**
+- 🎓 Student at University of Information and Technology · Artificial Intelligence.
 - 🧠 I build **AI apps** that see, listen and remember
 - 🔌 …and connect them to **real hardware** (Arduino, ESP32, MQTT)
 - 🌐 Then ship them as **full-stack web apps**
-- 📍 Vietnam 🇻🇳 · ⚡ Fun fact: **[something about you]**
+- 📍 Vietnam 🇻🇳 · ⚡ Fun fact: love AI
 
 </td>
 <td width="45%" valign="top">
